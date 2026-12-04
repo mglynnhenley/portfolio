@@ -86,7 +86,6 @@ export default function Home() {
         <legend>Now</legend>
         <p>Exploring ideas in AI safety — here are a few things I&apos;ve worked on and built:</p>
         <ProjectList items={currentProjects} />
-        <p><b>I&apos;m actively looking for cofounders.</b></p>
       </fieldset>
 
       <fieldset>
