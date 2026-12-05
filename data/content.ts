@@ -19,8 +19,7 @@ export const personalInfo: PersonalInfo = {
 export const currentProjects: Project[] = [
   {
     title: "Long-Horizon Evals",
-    description: "Benchmarks grounded in real-world data: impossible-assistant-bench and port-incident-response-bench",
-    link: "https://docs.google.com/document/d/1WuDD3CClayQ1ZEqaLP0VSP8HaKkljky2L1IBNMfag_4/edit?usp=sharing"
+    description: "Benchmarks grounded in real-world data: impossible-assistant-bench and port-incident-response-bench"
   },
   {
     title: "Pre-Deployment Simulation Environments",
